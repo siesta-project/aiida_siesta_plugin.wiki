@@ -1,0 +1,6 @@
+An updated list describing the compatibility between aiida-siesta and versions of the `Siesta package <https://gitlab.com/siesta-project/siesta/-/releases>`_.
+
+aiida-siesta 1.0.0 / 1.0.1
+..........................
+
+This version is compatible with all the Siesta versions, however the stm calculation plugin and the stm workchain only support old versions of the post-process tool "plstm". A new version of "plstm" was introduced from release Siesta MaX-1.0.
