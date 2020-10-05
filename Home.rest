@@ -5,6 +5,6 @@ This page is meant to gather useful information on the package that can not be b
 
 At the moment two pages are present:
 
-* Supported siesta versions for each aiida-siesta release
+* `Supported siesta versions for each aiida-siesta release <Supported-siesta-versions>`_.
 
-* Update test on released protocols
+* `Updates on released protocols <Protocols-validations>`_.
