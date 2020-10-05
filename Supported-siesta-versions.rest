@@ -1,4 +1,4 @@
-An updated list describing the compatibility between aiida-siesta and versions of the `Siesta package <https://gitlab.com/siesta-project/siesta/-/releases>`_.
+An updated list describing the compatibility between aiida-siesta and `versions of the Siesta package <https://gitlab.com/siesta-project/siesta/-/wikis/Guide-to-Siesta-versions>`_.
 
 aiida-siesta 1.0.0 / 1.0.1
 ..........................
