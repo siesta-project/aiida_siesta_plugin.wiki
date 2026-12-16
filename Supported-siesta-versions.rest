@@ -1,9 +1,29 @@
 An updated list describing the compatibility between aiida-siesta and `versions of the Siesta package <https://gitlab.com/siesta-project/siesta/-/wikis/Guide-to-Siesta-versions>`_.
 
 
+aiida-siesta 2.1.0
+..................
+Tested with SIESTA 5.4.2 (all the calculation plugins and workchains, including the STM plugin with the
+``plstm`` of that release). Any release of the SIESTA 5 series is expected to work. Older versions (the 4.1
+series and the MaX releases) were supported by earlier versions of the plugin and should keep working, but
+they have not been tested again for this release.
+
+Every build of SIESTA 5 supports PSML pseudopotentials (libpsml is a required dependency), so the
+"standard_psml" protocol works with all of them.
+
+When a calculation has no ``parent_calc_folder``, the plugin now writes ``DM.UseSaveDM F``. SIESTA 5 reads a
+saved density matrix by default, which could pick up a stale ``.DM`` file; for older versions this is
+already the default.
+
+
+aiida-siesta 2.0.0
+..................
+Should work with the same SIESTA versions as the 1.X plugin versions.
+
+
 aiida-siesta 1.1.0 / 1.1.1
 ..................
-All the calculations plugins and workchains distributed in this version are compatible with all the main Siesta releases (4.0 series, 4.1 series and the MaX-1.0 release), however, in order to fully experience the new "protocol system", is suggested the use of a Siesta version supporting PSML pseudos. In fact, the package distributes the "standard_psml" protocol, a collection of siesta input parameters that have been tested on elemental crystals. This protocol requires the use of PSML pseudopotential from the PseudoDojo repository.
+All the calculations plugins and workchains distributed in this version are compatible with all the pre-V5 main Siesta releases (4.0 series, 4.1 series and the MaX-1.0 release), however, in order to fully experience the new "protocol system", is suggested the use of a Siesta version supporting PSML pseudos. In fact, the package distributes the "standard_psml" protocol, a collection of siesta input parameters that have been tested on elemental crystals. This protocol requires the use of PSML pseudopotential from the PseudoDojo repository.
 
 
 aiida-siesta 1.0.0 / 1.0.1
